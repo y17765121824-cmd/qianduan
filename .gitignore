@@ -1,0 +1,14 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+
+# 日志
+*.log
+
+# 本地环境/IDE
+.DS_Store
+.vscode/
+.idea/
+.env.local
