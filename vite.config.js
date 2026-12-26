@@ -7,7 +7,7 @@ export default defineConfig({
   server: {
     port: 3000,
     open: true,
-    // 开发环境代理：把 /api 与图片路径代理到后端 8080，避免跨域
+    // 开发环境代理：把 /api 与静态资源路径代理到后端 9090，避免跨域
     proxy: {
       '/api': {
         target: 'http://localhost:9090',
